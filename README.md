@@ -31,6 +31,7 @@ It needs a `review-report.json` for the PR; without one, run consistent-code-rev
 
 ## Test results
 
+- Version 0.3.0: 0 pass, 0 fail, 11 reviewed-only, 0 not run. Description unchanged; the two new eval cases for earlier attempts and test-backed findings are listed in SKILL.md and not yet run.
 - Version 0.2.0: 0 pass, 0 fail, 11 reviewed-only, 0 not run. Read-through of the description only; no live-session run.
 
 ## Version
